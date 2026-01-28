@@ -1,0 +1,22 @@
+
+<nav class="navegacion">
+    <div class="nav_container" >
+      <div class="isotipo">
+      <img src="img/isotipo_blanco.png" width="35" height="35" class="d-inline-block align-text-top">
+        <a class="logotipo">
+          <a>c</a>ultu <a>a</a>lert 
+        </a>
+      </div>
+      
+      <div class="btn_group" >        
+        <!--<mat-icon class="nav_profile">account_circle</mat-icon>-->
+        <div class="user_group">
+          <p style="color: white;margin-left: 10px;">{{session.nombreUsuario}}</p>
+          <img src="img/ejemplo_perfil.jpg" class="profile_picture">
+        </div>
+        <button class="nav_button" type="submit" (click)="logout()">cerrar sesión</button>
+      </div>
+    </div>
+
+
+  </nav>

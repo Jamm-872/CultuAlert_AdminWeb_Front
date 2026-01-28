@@ -1,0 +1,93 @@
+.navegacion{
+    background: linear-gradient(90deg, rgb(205,12,54),rgb(171,13,47),rgb(154,5,38));
+    /*background-color: red;*/
+    width: 100%;
+    max-height: 100px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0,0.2);
+}
+
+.nav_container{
+    display: flex;
+    padding: 10px;
+    /*justify-content: right;*/
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logotipo{
+    font-family: myformat;
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.logotipo a{
+    font-size: 150%;
+    margin-left: 5px;
+    text-transform: uppercase;
+}
+
+.isotipo{
+    align-items: center;
+    display: flex;
+    padding: 10px;
+    margin-left: 2%;
+}
+
+.btn_group{
+    
+    width: 50%;
+    height: 100%;
+    position: relative; 
+    margin-right: 2%;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+
+.nav_profile{
+ height: 100%;
+ width: 60px;
+ font-size: 60px;
+ margin-right: 3%;
+ color: white;
+ cursor:pointer;
+}
+
+.nav_button{
+background-color: rgb(103, 15, 24) ;
+color: white;
+padding: 10px;
+border: none;
+border-radius: 15px;
+width: 20%;
+height: 80%;
+box-shadow: 0px 0px 4px black;
+font-family: "Raleway", sans-serif;
+font-weight: 600;
+font-style:normal;
+text-transform: capitalize;
+transition: all 0.3s;
+}
+
+ .nav_button:hover{
+    background-color: rgb(171,13,47) ;
+}
+
+.nav_button:active{
+    background-color: rgb(154,5,38);
+}
+
+.profile_picture{
+    width: 65px;
+    height: 65px;
+    margin: 0px 25px;
+    border-radius: 50%;
+
+}
+
+.user_group{
+    display: flex;
+    align-items: center;
+    margin: 0px 10px 0 0px;
+}

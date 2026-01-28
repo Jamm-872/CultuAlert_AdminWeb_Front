@@ -1,0 +1,97 @@
+<app-header></app-header>
+<div class="fondo2">
+    <div class="soli_container">
+        <p>Solicitud Número:</p>
+        <input [(ngModel)]="solicitudActual.idSolicitud" name="id" disabled="disabled">
+    </div>
+    <div class="form_container">
+     <form class="solicitudForm" >
+        <div class="form_item"> 
+            <label>Nombre del Evento: </label><br>
+            <input class="form_input" type="text" [(ngModel)]="solicitudActual.evento.nombreEvento" name="name">
+        </div> 
+        <div class="form_item" >
+            <label>Descripción: </label>
+            <textarea class="form_input big_input" type="text" [(ngModel)]="solicitudActual.evento.descripcion" name="description" rows="5"></textarea>
+        </div>
+        <div class="form_item" *ngIf="solicitudActual.evento.informacionAdd">
+            <label>Información Adicional: </label>
+            <textarea class="form_input big_input" type="text" [(ngModel)]="solicitudActual.evento.informacionAdd" name="additional" rows="5"></textarea>
+        </div>
+        <div class="form_item" *ngIf="solicitudActual.evento.redesSociales.length != 0">
+            <label>Redes Sociales: </label>
+            <div style="display: flex;">
+                <div  *ngFor="let red of solicitudActual.evento.redesSociales" class="social_box">
+                    <a *ngIf="red.nombreRedSocial == socialNets[0]" class="logo_container" href="{{red.url}}" target="_blank" >
+                        <img src="img/Facebook-Logo.png" style="width: 50px; height: 50px;">
+                    </a>
+                    <a *ngIf="red.nombreRedSocial == socialNets[1]" class="logo_container" href="{{red.url}}" target="_blank">
+                        <img src="img/X-Logo.png" style="width: 80px; height: 40px;">
+                    </a>
+                    <a *ngIf="red.nombreRedSocial == socialNets[2]" class="logo_container" href="{{red.url}}" target="_blank">
+                        <img src="img/ig-logo.png" style="width: 100px; height: 50px;">
+                    </a>
+                    <a *ngIf="red.nombreRedSocial == socialNets[3]" class="logo_container" href="{{red.url}}" target="_blank">
+                        <img src="img/Youtube_logo.png" style="width: 60px; height: 40px;">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="form_item">
+            <label>Duración: </label>
+            <input class="form_input" type="text" [(ngModel)]="solicitudActual.evento.duracion" name="duration">
+        </div>
+        <div class="form_item">
+            <label>Categorias: </label>
+            <div style="display: flex;">
+                <div class="cat_box" *ngFor="let cat of solicitudActual.evento.categorias">
+                    <a class="categori">{{cat.nombreCategoria}}</a>
+                </div>
+            </div>
+       </div>
+        <div class="form_item">
+            <label>Ubicacion: </label>
+            <input class="form_input" type="text" [(ngModel)]="solicitudActual.evento.ubicacion" name="location">
+        </div>
+        <div class="form_item">
+            <label>Imagenes: </label>
+            <div class="img_box">
+                <div  *ngFor="let img of solicitudActual.evento.imagenes">
+                    <a [href]="img.url" target="_blank"><img class="imagen" [src]="img.url"></a>
+                </div>
+            </div>
+        </div>
+        <div class="btn_box">
+            <!--<button *ngIf="solicitudActual.estado == 'A'" class="form_btn reject_btn" (click)="decline()">CANCELAR</button>
+            <button *ngIf="solicitudActual.estado == 'B'" class="form_btn reject_btn" (click)="decline()">RECHAZAR</button>
+            <button *ngIf="solicitudActual.estado == 'B'" class="form_btn accept_btn" (click)="accept()">ACEPTAR</button>-->
+
+            <button type="button" *ngIf="solicitudActual.estado == 'A'" class="form_btn reject_btn" (click)="openReject()">CANCELAR</button>
+            <button type="button" *ngIf="solicitudActual.estado == 'B'" class="form_btn reject_btn" (click)="openReject()">RECHAZAR</button>
+            <button type="button" *ngIf="solicitudActual.estado == 'B'" class="form_btn accept_btn" (click)="openAccept()">ACEPTAR</button>
+
+        </div>
+     </form>
+    </div>
+</div>
+
+<!-- MODAL -->
+<div *ngIf="showModal" class="modal-overlay">
+  <div class="modal-box">
+
+    <!-- RECHAZAR -->
+    <ng-container *ngIf="modalType === 'reject'">
+      <p *ngIf="solicitudActual.estado == 'B'" class="modal-title">Indicar motivo de rechazo: </p>
+      <p *ngIf="solicitudActual.estado == 'A'" class="modal-title">Indicar motivo de cancelación:</p>
+      <textarea rows="3" class="modal-input"></textarea>
+      <button (click)="volver()" class="modal-btn">Aceptar</button>
+    </ng-container>
+
+    <!-- ACEPTAR -->
+    <ng-container *ngIf="modalType === 'accept'">
+      <p class="modal-title success">El evento ha sido aprobado</p>
+      <button (click)="volver()" class="modal-btn">Volver</button>
+    </ng-container>
+
+  </div>
+</div>

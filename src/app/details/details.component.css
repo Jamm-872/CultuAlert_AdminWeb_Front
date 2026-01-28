@@ -1,0 +1,374 @@
+.fondo2{
+
+    width: 100%;
+    min-height: 100vh;
+    justify-content: center;
+    display: block;
+    background: transparent;
+    position: absolute;
+}
+
+.soli_container{
+    width: 70%;
+    position: relative;
+    justify-self: center;
+    padding: 5px;
+    margin-top: 5px;
+    display: flex;
+    color:rgb(103, 15, 34) ;
+}
+.soli_container p{
+    margin-top: 2% !important;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 10px;
+    
+}
+.soli_container input{
+    border: none;
+    background-color: transparent;
+    margin: 1%;
+    font-size: 30px;
+    color: black;
+    font-weight: bold;
+}
+
+.form_container{
+    width: 70%;
+    margin-top: 5px;
+    margin-bottom: 20px;   
+    border-radius: 25px;
+    background-color: white;
+    position: relative;
+    justify-self: center;
+    padding: 10px;
+    box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.2);
+}
+.titulo{
+    margin-top: 300px;
+    width: 30%;
+}
+
+.form_item{
+    display: flex;
+    padding: 10px;
+    /*border: 2px solid black;*/
+    justify-content: space-between;
+    justify-self: center;
+    width: 90%;
+}
+
+.form_item2{
+    display: flex;
+    padding: 10px;
+    width: 90%;
+    justify-content: space-between;
+    justify-self: center;
+}
+
+.form_item label{
+    color: rgb(103, 15, 34);
+    font-weight: bold;
+}
+
+.form_input{
+    border: 2px solid rgb(61, 61, 61);
+    left: 10px !important;
+    width: 700px;
+    border-radius: 10px;
+    padding: 0px 10px 0px 10px;
+}
+
+.big_input{
+    /*height: 120px;*/
+}
+
+.social_box{
+    display: flex;
+    /*background-color: blueviolet;*/
+}
+
+.cat_box{
+    display: inline;
+    /*background-color: aqua;*/
+}
+
+.categori{
+    padding: 10px;
+    text-decoration: none;
+    cursor:default ;
+    border: 2px solid rgb(103, 15, 34);
+    color: rgb(103, 15, 34);
+    box-shadow: 0px 0px 8px black;
+    border-radius: 25px;
+    margin: 10px;
+    animation: none;
+    font-weight: bold;
+}
+
+.img_box{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    background-color: rgb(205,205,205 );
+    max-width: 750px;
+    align-items: center;
+    border: 3px rgb(130, 130, 130) dashed ;
+    justify-content: center;
+}
+.imagen{
+    width: 200px;
+    height: 200px;
+    margin: 20px;
+    transition: 0.2s ease;
+}
+
+.logo_container{
+    margin: 0px 10px;
+    background-color: white;
+    width: 100px;
+    padding: 10px;
+    border-radius: 25px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.logo_container:hover{
+    background-color: rgb(205, 205, 205);
+    box-shadow: 0px 0px 10px rgba(0, 0, 10, 0.5);
+}
+.logo_container:active{
+    background-color: rgb(174, 174, 174);
+    box-shadow: 0px 0px 10px rgba(0, 0, 10, 0.5);
+}
+
+
+.logo_ig{
+    width: 140px;
+    height: 50px;
+}
+
+.imagen:hover{
+    width: 220px;
+    height: 220px;
+}
+
+.socialNet{
+    padding: 12px;
+    border: none;
+    border-radius: 15px;
+    margin: 10px;
+    text-decoration: none;
+    color: white;
+}
+
+.facebookBtn{
+    background-color: rgb(59, 89, 152);
+    font-family: formatFB;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.facebookBtn:hover{
+    background-color: rgb(45, 67, 113);
+}
+
+.youtubeBtn{
+    background-color: rgb(255, 0, 51);
+    font-family: formatYT;
+    font-size: 20px;
+}
+
+.youtubeBtn:hover{
+    background-color: rgb(206, 0, 41);
+}
+
+.instagramBtn{
+   background: linear-gradient(45deg, rgb(241,0,19),rgb(215,0,91),rgb(191,0,166));
+   font-family: formatIG;
+}
+
+.instagramBtn:hover{
+    background: linear-gradient(45deg, rgb(195, 0, 16),rgb(169, 1, 71),rgb(150, 0, 130));
+}
+
+.btn_box{
+    /*border: 4px dashed turquoise;*/
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin: 10px 0px;
+}
+
+.form_btn{
+    margin: 0px 50px;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    width: 20%;
+    color: white;
+    font-family: "Raleway", sans-serif;
+    font-weight: bold;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.5);
+}
+
+.accept_btn{
+    background-color: rgb(11, 151, 0);
+}
+.accept_btn:hover{
+    background-color: rgb(9, 135, 0);
+}
+.accept_btn:active{
+    background-color: rgb(9, 108, 2);
+}
+
+.reject_btn{
+    background-color: rgb(234, 0, 0);
+}
+.reject_btn:hover{
+    background-color: rgb(195, 1, 1);
+}
+.reject_btn:active{
+    background-color: rgb(169, 0, 0);
+}
+
+
+
+
+.modals_container{
+    width: 100%;
+    height: 350px;
+    position: absolute;
+    /*background-color: green;*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30%;
+    /*margin-left: 25%;*/
+    justify-self: center;
+    z-index: 200;
+}
+
+.modal{
+    padding: 15px;
+    width: 500px;
+    height: 250px;
+    background-color: white;
+    display: block;
+    position: relative;
+    justify-self: center;
+    justify-content: center;
+    border-radius: 15px;
+    box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.5);
+}
+
+.txt_modal1{
+    color: rgb(103, 15, 34);
+    font-family: "Raleway", sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.txt_modal2{
+    /*background-color: rebeccapurple;*/
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+}
+
+.modal_input{
+    border: 2px solid rgb(61, 61, 61);
+    left: 10px !important;
+    width: 100%;
+    border-radius: 10px;
+    padding: 0px 10px 0px 10px;
+}
+.modal_btn{
+    align-self: center;
+    justify-self: center;
+    margin-top: 7%;
+    display: flex;
+    padding: 10px 60px;
+    background-color: rgb(103, 15, 24) ;
+    color: white;
+    box-shadow: 0px 0px 3px black;
+    border: none;
+    border-radius: 15px;
+    text-align: center;
+    font-family: "Raleway", sans-serif;
+    font-weight: bold;
+}
+
+.succes_message{
+    /*background-color: red;*/
+    padding: 30px;
+    font-size: 20px;
+    display: flex;
+    position: relative;
+    color: rgb(11, 151, 0);
+    justify-self: center;
+    font-family: "Raleway", sans-serif;
+}
+
+.darkheme{
+    position:absolute;
+    z-index: 100;
+    width: 100%;
+    height: 1337px;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100vw;
+  height: 100vh;
+
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-box {
+  background: white;
+  width: 420px;
+  padding: 25px;
+  border-radius: 15px;
+
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.modal-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.modal-title.success {
+  color: green;
+}
+
+.modal-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.modal-btn {
+  margin-top: 20px;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 10px;
+  background: #671018;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}

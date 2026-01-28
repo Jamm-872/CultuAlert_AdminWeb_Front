@@ -1,0 +1,42 @@
+<app-header></app-header>
+<div class="cabecera">
+        <p class="subtitulo" style="justify-self: center;">Solicitudes de Eventos</p>
+    </div>
+<div>
+    <table>
+        <thead>
+            <tr>
+                <th scope="col">Nombre</th>
+                <th scope="col">Categorias</th>
+                <th scope="col">Fecha de Envio</th>
+                <th scope="col">Distrito</th>
+                <th scope="col">Estado</th>
+                <th scope="col">Detalles</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let soli of solicitudes | paginate: { itemsPerPage: 5, currentPage: p }" style="min-width: 250px;">
+                <td style="text-align: left; max-width: 400px;">{{soli.evento.nombreEvento}}</td>
+                <td class="categories">
+                    <div class="category" *ngFor="let cat of soli.evento.categorias ">
+                        <div class="category_name">{{cat.nombreCategoria}}</div>
+                    </div>
+                </td>
+                
+                <td>{{soli.fechaEnvio}}</td>
+                <td>{{soli.evento.ubicacion}}</td>
+                <td>
+                    <div *ngIf="soli.estado == 'A'" class="state_approved">Aprobado</div>
+                    <div *ngIf="soli.estado == 'B'" class="state_wait">Pendiente</div>
+                    <div *ngIf="soli.estado == 'C'" class="state_disapproved">Desaprobado</div>
+                </td>
+                <td>
+                    <button class="details_btn" [ngClass]="{'details_btn_disable':soli.estado =='C'}" (click)="verDetalles(soli.idSolicitud)">Ver</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="paginator">
+    <pagination-controls (pageChange)="p = $event" previousLabel="Anterior" nextLabel="Siguiente"></pagination-controls>
+</div>

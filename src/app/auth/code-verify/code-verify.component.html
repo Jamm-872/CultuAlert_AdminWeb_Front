@@ -1,0 +1,19 @@
+<div class="fondo">
+    <div class="isotipo">
+        <img src="img/isotipo_blanco.png" width="55" height="55" class="d-inline-block align-text-top">
+        <h1 class="logotipo"><a>C</a>ultu <a>A</a>lert</h1>
+    </div>
+    <div class="verify_container">
+        <h3 class="title">Verificación</h3>
+        <p class="subtitle">Ingrese el código de 4 dígitos que recibirá al correo electrónico que ha indicado</p>
+        <div class="input_otp">
+            <input type="text" #txt1 maxlength="1" (keyup)="move(txt1,txt2)" required="require" [(ngModel)]="input1" >
+            <input type="text" #txt2 maxlength="1" (keyup)="move(txt2,txt3)" required="require" [(ngModel)]="input2" >
+            <input type="text" #txt3 maxlength="1" (keyup)="move(txt3,txt4)"  required="require"[(ngModel)]="input3" >
+            <input type="text" #txt4 maxlength="1" (keyup)="move(txt4,'')" required="require" [(ngModel)]="input4" >
+        </div>
+        <div class="btn_box">
+            <button class="btnverify btn_1" (click)="ir()">Verificar</button>
+        </div>
+    </div>
+</div>

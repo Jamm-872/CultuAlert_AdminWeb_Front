@@ -1,0 +1,36 @@
+<div class="fondo">
+    <div class="isotipo">
+        <img src="img/isotipo_blanco.png" width="55" height="55" class="d-inline-block align-text-top">
+        <h1 class="logotipo"><a>C</a>ultu <a>A</a>lert</h1>
+    </div>
+    <div class="login_container">
+        <h3 class="title">login</h3>
+        <form class="form_container">
+            <div class="form_item">
+                <input type="text" placeholder="" required="required" autocomplete="off" [(ngModel)]="usuario.nombreUsuario" name="nombreUsuario">
+                <div class="lalbelline">usuario</div>
+            </div>
+            <div class="form_item">
+                <input type="{{ changetype? 'password' : 'text'}}" id="password" placeholder="" required="required" autocomplete="off"  [(ngModel)]="usuario.contrasenia" name="contrasenia">
+                <div class="lalbelline">contraseña</div>
+                <mat-icon class="view_icon" id="view_icon" (click)="viewpass()">{{changetype?'visibility':'visibility_off'}}</mat-icon>
+            </div>
+            <!--<div class="form_link">
+               <a href="/forgotpassword"> Olvido su contraseña?</a> 
+            </div>-->
+           <div class="btn_box" style="margin-top: 10%;">
+            <button type="button" class="btnlogin btn_1" (click)="onLogin()">iniciar sesión</button>
+           </div> 
+        </form>
+    </div>
+</div>
+
+<div *ngIf="darktheme" class="darkheme"></div>
+<div *ngIf="modal" class="modals_container">
+   <div class="modal"> 
+        <h3 class="titlemodal">Cuidado</h3>
+        <p style="justify-self: center; text-align: center;" *ngIf="usuario.nombreUsuario == '' || usuario.contrasenia =='' ">Faltan campos por ingresar, intentelo de nuevo</p>
+        <p style="justify-self: center; text-align: center;" *ngIf="usuario.nombreUsuario != '' && usuario.contrasenia !='' ">El usuario o la contraseña no es la correcta, intentelo de nuevo</p>
+        <button (click)="close()" class="modal_btn">Aceptar</button>
+    </div>
+</div>

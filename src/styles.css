@@ -1,0 +1,51 @@
+/* You can add global styles to this file, and also import other style files */
+
+@font-face {
+    font-family: "myformat";
+    src: url('./assets/fonts/Nepoboy.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "formatFB";
+    src: url('./assets/fonts/Klavika-Regular.otf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "formatYT";
+    src: url('./assets/fonts/AlternateGotNo1D.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "formatIG";
+    src: url('./assets/fonts/Instagram\ Sans\ Headline.otf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+.fondo{
+    width: 100%;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    display: block;
+    background: linear-gradient(45deg, rgb(205,12,54),rgb(171,13,47),rgb(154,5,38)) 0 0 / 500% no-repeat;
+    position: absolute;
+    animation: cambio 5s ease infinite;
+}
+
+@keyframes cambio{
+    0%{background-position: 0 50%, 0 0;}
+    50%{background-position: 100% 50%, 0 0;}
+    100%{background-position: 0 50%, 0 0;}
+}
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
