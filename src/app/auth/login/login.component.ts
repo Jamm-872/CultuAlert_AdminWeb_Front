@@ -16,6 +16,12 @@ import { AuthService } from '../../services/auth.service';
 })
 export class LoginComponent {
 
+  /*
+  Usuarios:
+    { nombreUsuario: 'user1', contrasenia: '1234',}
+    { nombreUsuario: 'user2', contrasenia: '1234',}  
+  */
+
   // Modelo de login
   usuario: Login = new Login('', '');
 
